@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\A.M\\source\\repos\\MidExamProjectAdvancedProgramming\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{55B2DC4C-F6FA-4F46-86A1-F9E3BD3F9D4B}|MidExamProjectAdvancedProgramming\\MidExamProjectAdvancedProgramming.csproj|c:\\users\\a.m\\source\\repos\\midexamprojectadvancedprogramming\\midexamprojectadvancedprogramming\\ui\\frmadmindashboardmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{55B2DC4C-F6FA-4F46-86A1-F9E3BD3F9D4B}|MidExamProjectAdvancedProgramming\\MidExamProjectAdvancedProgramming.csproj|solutionrelative:midexamprojectadvancedprogramming\\ui\\frmadmindashboardmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55B2DC4C-F6FA-4F46-86A1-F9E3BD3F9D4B}|MidExamProjectAdvancedProgramming\\MidExamProjectAdvancedProgramming.csproj|C:\\Users\\A.M\\source\\repos\\MidExamProjectAdvancedProgramming\\midexamprojectadvancedprogramming\\ui\\projects\\frmprojects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{55B2DC4C-F6FA-4F46-86A1-F9E3BD3F9D4B}|MidExamProjectAdvancedProgramming\\MidExamProjectAdvancedProgramming.csproj|solutionrelative:midexamprojectadvancedprogramming\\ui\\projects\\frmprojects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55B2DC4C-F6FA-4F46-86A1-F9E3BD3F9D4B}|MidExamProjectAdvancedProgramming\\MidExamProjectAdvancedProgramming.csproj|C:\\Users\\A.M\\source\\repos\\MidExamProjectAdvancedProgramming\\midexamprojectadvancedprogramming\\dal\\citydal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55B2DC4C-F6FA-4F46-86A1-F9E3BD3F9D4B}|MidExamProjectAdvancedProgramming\\MidExamProjectAdvancedProgramming.csproj|solutionrelative:midexamprojectadvancedprogramming\\dal\\citydal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55B2DC4C-F6FA-4F46-86A1-F9E3BD3F9D4B}|MidExamProjectAdvancedProgramming\\MidExamProjectAdvancedProgramming.csproj|C:\\Users\\A.M\\source\\repos\\MidExamProjectAdvancedProgramming\\midexamprojectadvancedprogramming\\ui\\projects\\frmprojects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55B2DC4C-F6FA-4F46-86A1-F9E3BD3F9D4B}|MidExamProjectAdvancedProgramming\\MidExamProjectAdvancedProgramming.csproj|solutionrelative:midexamprojectadvancedprogramming\\ui\\projects\\frmprojects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmAdminDashboardMain.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\A.M\\source\\repos\\MidExamProjectAdvancedProgramming\\MidExamProjectAdvancedProgramming\\UI\\frmAdminDashboardMain.cs",
+              "RelativeDocumentMoniker": "MidExamProjectAdvancedProgramming\\UI\\frmAdminDashboardMain.cs",
+              "ToolTip": "C:\\Users\\A.M\\source\\repos\\MidExamProjectAdvancedProgramming\\MidExamProjectAdvancedProgramming\\UI\\frmAdminDashboardMain.cs [Design]",
+              "RelativeToolTip": "MidExamProjectAdvancedProgramming\\UI\\frmAdminDashboardMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T09:10:08.793Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "cityDAL.cs",
+              "DocumentMoniker": "C:\\Users\\A.M\\source\\repos\\MidExamProjectAdvancedProgramming\\MidExamProjectAdvancedProgramming\\DAL\\cityDAL.cs",
+              "RelativeDocumentMoniker": "MidExamProjectAdvancedProgramming\\DAL\\cityDAL.cs",
+              "ToolTip": "C:\\Users\\A.M\\source\\repos\\MidExamProjectAdvancedProgramming\\MidExamProjectAdvancedProgramming\\DAL\\cityDAL.cs",
+              "RelativeToolTip": "MidExamProjectAdvancedProgramming\\DAL\\cityDAL.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAswHwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T08:01:02.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmProjects.cs",
+              "DocumentMoniker": "C:\\Users\\A.M\\source\\repos\\MidExamProjectAdvancedProgramming\\MidExamProjectAdvancedProgramming\\UI\\Projects\\frmProjects.cs",
+              "RelativeDocumentMoniker": "MidExamProjectAdvancedProgramming\\UI\\Projects\\frmProjects.cs",
+              "ToolTip": "C:\\Users\\A.M\\source\\repos\\MidExamProjectAdvancedProgramming\\MidExamProjectAdvancedProgramming\\UI\\Projects\\frmProjects.cs",
+              "RelativeToolTip": "MidExamProjectAdvancedProgramming\\UI\\Projects\\frmProjects.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T16:13:52.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmProjects.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\A.M\\source\\repos\\MidExamProjectAdvancedProgramming\\MidExamProjectAdvancedProgramming\\UI\\Projects\\frmProjects.cs",
+              "RelativeDocumentMoniker": "MidExamProjectAdvancedProgramming\\UI\\Projects\\frmProjects.cs",
+              "ToolTip": "C:\\Users\\A.M\\source\\repos\\MidExamProjectAdvancedProgramming\\MidExamProjectAdvancedProgramming\\UI\\Projects\\frmProjects.cs [Design]",
+              "RelativeToolTip": "MidExamProjectAdvancedProgramming\\UI\\Projects\\frmProjects.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T16:13:09.863Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
